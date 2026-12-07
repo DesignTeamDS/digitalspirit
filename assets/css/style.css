@@ -554,7 +554,7 @@ html.show-preloader body > *:not(.preloader), html.is-entering body > *:not(.pt)
 .stat__label { font-size: 0.875rem; color: var(--muted); max-width: 22ch; }
 
 /* Trabalhos em destaque */
-.works { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); row-gap: clamp(64px, 9vw, 150px); }
+.works.archive-grid { padding-top: 0; }
 .work-card { display: block; position: relative; }
 .work-card__media { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--paper-2); }
 .work-card__media img { position: absolute; inset: 0; transition: transform 1.4s var(--ease); }
@@ -627,7 +627,7 @@ html.show-preloader body > *:not(.preloader), html.is-entering body > *:not(.pt)
 .roll { position: relative; display: inline-block; overflow: hidden; vertical-align: top; padding: 0.1em 0 0.14em; margin: -0.1em 0 -0.14em; }
 .roll > span { position: relative; display: block; transition: transform 0.8s var(--ease); }
 .roll > span::after { content: attr(data-t); position: absolute; left: 0; top: 100%; padding-top: 0.24em; color: var(--red); white-space: inherit; }
-.svc-row:hover .roll > span { transform: translateY(calc(-100% - 0.24em)); }
+.svc-row:hover .roll > span, .arow:hover .roll > span { transform: translateY(calc(-100% - 0.24em)); }
 .svc-row:hover .svc-row__num { color: var(--red); }
 .svc-row__num { transition: color 0.4s; }
 
